@@ -44,9 +44,11 @@
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
+<img width="501" height="845" alt="Screenshot 2026-12-09 090310" src="https://github.com/user-attachments/assets/f86a8b80-61fb-412e-a80e-d8baa098a427" />
+<img width="495" height="160" alt="Screenshot 2026-12-09 090316" src="https://github.com/user-attachments/assets/44440b8b-83c9-4bdb-92a7-5b02b94b8337" />
 
-### Name:
-### Register Number:
+### Name:kayalvizhi
+### Register Number:26007751
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
